@@ -194,6 +194,11 @@ collections:
 
 # Defaults
 defaults:
+  # hamilton folder (backup of rnid.hamiltonlits.org): keep it out of sitemap.xml
+  - scope:
+      path: "hamilton"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""
